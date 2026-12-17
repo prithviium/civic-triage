@@ -1,2 +1,2 @@
-# civic-triage
+# Civic Triage
 
